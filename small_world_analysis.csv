@@ -1,0 +1,13 @@
+Metric,Value
+Nodes,36426
+Edges,46230
+Average Degree,2.54
+Avg Path Length,25.5972
+Diameter,81.64
+Clustering Coefficient,0.028842
+Random Avg Path,11.0982
+Random Clustering,0.000015
+Clustering Ratio,1888.6919
+Path Ratio,2.3064
+Small-World σ,818.8799
+Small-World Status,STRONG small-world properties

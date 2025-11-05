@@ -1,0 +1,31 @@
+============================================================
+NAIROBI MATATU NETWORK ANALYSIS SUMMARY
+============================================================
+
+Network Statistics:
+------------------------------------------------------------
+  Total Nodes: 36,426
+  Total Edges: 88,809
+  Matatu Hubs: 15
+  Critical Intersections Identified: 20
+
+Small-World Properties:
+------------------------------------------------------------
+  Small-World Coefficient (σ): 818.88
+  Average Path Length: 25.60 hops
+  Clustering Coefficient: 0.0288
+  Network Diameter: 81.64 hops
+
+Critical Node (Top Ranked):
+------------------------------------------------------------
+  Location: Komarock-Mwiki Road
+  Betweenness Centrality: 0.191887
+  Coordinates: (-1.2505, 36.9398)
+
+Most Impactful Closure:
+------------------------------------------------------------
+  Location: Komarock-Mwiki Road
+  Average Delay: 0.00 minutes
+  Routes Affected: 0
+  Routes Disconnected: 0
+
