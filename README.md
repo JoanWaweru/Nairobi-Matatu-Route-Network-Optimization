@@ -268,11 +268,11 @@ Contributions are welcome! Areas for enhancement:
 
 This project is open source and available under the MIT License.
 
-## 👤 Author
+## 👤 Author: Joan Waweru
 
 **Network Analysis Project**
 - Course: Social and Technological Networks
-- Institution: [Your University]
+- Institution: University of Debrecen
 - Year: 2025
 
 ## 🙏 Acknowledgments
@@ -285,9 +285,9 @@ This project is open source and available under the MIT License.
 ## 📧 Contact
 
 For questions or collaboration:
-- Email: [your-email]
-- GitHub: [@yourusername]
-- LinkedIn: [your-profile]
+- Email: joanwaweru.tech@gmail.com
+- GitHub: [@JoanWaweru]
+- LinkedIn: [JoanWaweru]
 
 ---
 
